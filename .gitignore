@@ -1,1 +1,20 @@
 .DS_Store
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Checkpoints / training outputs
+checkpoints/
+
+# Pytest cache
+.pytest_cache/

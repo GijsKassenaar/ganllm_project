@@ -1,5 +1,0 @@
-Metadata-Version: 2.1
-Name: ganllm
-Version: 0.1.0
-Summary: Adversarial GRPO Refinement Framework for human-like text generation
-Requires-Python: >=3.9
